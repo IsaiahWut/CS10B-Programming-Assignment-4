@@ -1,0 +1,50 @@
+IntVector(unsigned capacity = 0, int value = 0) - DONE
+~IntVector() - DONE
+unsigned size() const - DONE
+unsigned capacity() const - DONE
+bool empty() const - DONE
+const int & at(unsigned index) const - DONE
+int & at(unsigned index) - DONE
+void insert(unsigned index, int value) ****
+void erase(unsigned index) ****
+const int & front() const - DONE
+int & front() - DONE
+const int & back() const - DONE
+int & back() - DONE
+void assign(unsigned n, int value) ***
+void push_back(int value) - add the value given to the array[size] index, then ++ size.
+void pop_back() - if the size is == 0, throw an exception, if not, subtract size --
+void clear() **
+void resize(unsigned n, int value = 0) ***
+void reserve(unsigned n) ***
+void expand() ***
+void expand(unsigned amount) ***
+
+
+FUNCTIONS TO DO
+insert - DONE
+erase - DONE
+assign  
+push_back - DONE
+pop_back - DONE
+clear - DONE 
+resize - DONE
+reserve - DONE
+
+Private:
+expand - DONE NEED TO CHECK THO
+expand(amount) - DONE NEED TO CHECK THO
+
+FUNCTIONS THAT DONT WORK
+push_back
+insert
+resize
+assign
+
+insert has an unhandled exception
+
+the rest of the functions have segmentation fault errors
+
+
+old array is not deleted properly apparently
+inconsistent indentation
